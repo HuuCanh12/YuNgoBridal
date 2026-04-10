@@ -1,0 +1,352 @@
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng Giá Dịch Vụ - YuNgoBridal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-2 custom-navbar">
+                <div class="container">
+                        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                                <img src="images/Logo/Logo.jpg" alt="YuNgoBridal Logo" class="main-logo">
+                            <span class="fw-bold main-logo-text">YuNgoBridal</span>
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="mainNavbar">
+                                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-links">
+                                        <li class="nav-item"><a class="nav-link" href="about.html">Giới thiệu</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="services.html">Dịch vụ</a></li>
+                                        <li class="nav-item"><a class="nav-link active" href="pricing.html">Bảng giá</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="gallery.html">Bộ sưu tập</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                                </ul>
+                        </div>
+                </div>
+        </nav>
+
+        <div class="main-banner" style="width:100vw;max-width:100%;overflow:hidden;">
+            <img src="images/Logo/Banner.png" alt="Banner Yu Ngo Bridal" style="width:100vw;max-width:100%;height:auto;display:block;object-fit:cover;">
+        </div>
+
+        <header class="hero position-relative animate__animated animate__fadeInDown" style="background:none;box-shadow:none;min-height:unset;padding-top:0;">
+                <div class="container text-center position-relative hero-content" style="z-index:1;">
+                        <h1 class="main-hero-title">BẢNG GIÁ DỊCH VỤ</h1>
+                        <p class="main-hero-slogan">YuNgoBridal - Tinh hoa trong từng khoảnh khắc</p>
+                </div>
+        </header>
+
+        <main class="main-content container animate__animated animate__fadeIn animate__delay-1s">
+            <ul class="nav nav-pills mb-5 justify-content-center custom-tabs" id="pricingTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="tab-1day-tab" data-bs-toggle="pill" data-bs-target="#tab-1day" type="button" role="tab" aria-controls="tab-1day" aria-selected="true">Trọn gói 1 ngày</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-2day-tab" data-bs-toggle="pill" data-bs-target="#tab-2day" type="button" role="tab" aria-controls="tab-2day" aria-selected="false">Trọn gói 2 ngày</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-outdoor-tab" data-bs-toggle="pill" data-bs-target="#tab-outdoor" type="button" role="tab" aria-controls="tab-outdoor" aria-selected="false">Gói ngoại cảnh</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-weddingday-tab" data-bs-toggle="pill" data-bs-target="#tab-weddingday" type="button" role="tab" aria-controls="tab-weddingday" aria-selected="false">Gói ngày cưới</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-dress-tab" data-bs-toggle="pill" data-bs-target="#tab-dress" type="button" role="tab" aria-controls="tab-dress" aria-selected="false">Thuê váy cưới</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-gate-tab" data-bs-toggle="pill" data-bs-target="#tab-gate" type="button" role="tab" aria-controls="tab-gate" aria-selected="false">Ảnh cổng</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-engage-tab" data-bs-toggle="pill" data-bs-target="#tab-engage" type="button" role="tab" aria-controls="tab-engage" aria-selected="false">Ăn hỏi</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-ceremony-tab" data-bs-toggle="pill" data-bs-target="#tab-ceremony" type="button" role="tab" aria-controls="tab-ceremony" aria-selected="false">Dịch vụ lễ</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="pricingTabsContent">
+                <div class="tab-pane fade show active" id="tab-1day" role="tabpanel" aria-labelledby="tab-1day-tab">
+                    <div class="row g-4">
+                        <!-- Trọn gói trong 1 ngày -->
+                        <div class="col-md-4">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/1.png" class="card-img-top" alt="Trọn gói 1 ngày 1">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Ngoại Cảnh</h5>
+                                    <ul class="features-list">
+                                        <li>1 ngày cưới + ngoại cảnh Sài Gòn</li>
+                                        <li>Váy TK Độc quyền + Váy TK</li>
+                                        <li>Album 25x35 (40 trang)</li>
+                                        <li>Ảnh 60x90 tráng gương HQ mới</li>
+                                        <li>Team Take Care + Manocanh</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/2.png" class="card-img-top" alt="Trọn gói 1 ngày 2">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Studio</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp ngoại cảnh nhiều địa điểm</li>
+                                        <li>Váy cưới cao cấp</li>
+                                        <li>Album 30 trang</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/3.png" class="card-img-top" alt="Trọn gói 1 ngày 3">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói VIP Ngoại Cảnh</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp trong ngày, váy cưới cơ bản</li>
+                                        <li>Album 20 trang</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-4 mt-3">
+                        <div class="col-md-4">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/4.png" class="card-img-top" alt="Trọn gói 1 ngày 4">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói VIP Studio</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp trong ngày, váy cưới cơ bản</li>
+                                        <li>Album nhỏ</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/11.png" class="card-img-top" alt="Trọn gói 1 ngày 11">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Ảnh Cổng</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp trong ngày, váy cưới đặc biệt</li>
+                                        <li>Album thiết kế riêng</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-2day" role="tabpanel" aria-labelledby="tab-2day-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/6.png" class="card-img-top" alt="Trọn gói 2 ngày 6">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói 2 ngày - Cao cấp</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp 2 ngày, nhiều địa điểm</li>
+                                        <li>Váy cưới cao cấp</li>
+                                        <li>Album lớn</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/7.png" class="card-img-top" alt="Trọn gói 2 ngày 7">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói 2 ngày </h5>
+                                    <ul class="features-list">
+                                        <li>Chụp 2 ngày, váy cưới đặc biệt</li>
+                                        <li>Album thiết kế riêng</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-outdoor" role="tabpanel" aria-labelledby="tab-outdoor-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/5.png" class="card-img-top" alt="Gói chụp ngoại cảnh 5">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Ngoại Cảnh</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp ngoại cảnh Sài Gòn</li>
+                                        <li>Trang phục đa dạng</li>
+                                        <li>Album thiết kế riêng</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-weddingday" role="tabpanel" aria-labelledby="tab-weddingday-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/8.png" class="card-img-top" alt="Gói chụp ngày cưới 8">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Chụp Ngày Cưới</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp ngày cưới, váy cưới cao cấp</li>
+                                        <li>Album nhỏ</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/12.png" class="card-img-top" alt="Gói chụp ngày cưới 12">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Chụp Ngày Cưới VIP</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp ảnh gia đình ngày cưới</li>
+                                        <li>Trang phục đa dạng</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-dress" role="tabpanel" aria-labelledby="tab-dress-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/9.png" class="card-img-top" alt="Thuê váy cưới 9">
+                                <div class="card-body">
+                                    <h5 class="card-title">Thuê Váy Cưới Cao Cấp</h5>
+                                    <ul class="features-list">
+                                        <li>Dòng Classic</li>
+                                        <li>Dòng Premium</li>
+                                        <li>Dòng Luxury</li>
+                                        <li>Dòng VIP Độc Quyền</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-gate" role="tabpanel" aria-labelledby="tab-gate-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/10.png" class="card-img-top" alt="Gói ảnh cổng 10">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Ảnh Cổng</h5>
+                                    <ul class="features-list">
+                                        <li>Chụp ảnh cổng cưới</li>
+                                        <li>Trang phục đa dạng</li>
+                                        <li>Ảnh lớn tráng gương</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-engage" role="tabpanel" aria-labelledby="tab-engage-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/13.png" class="card-img-top" alt="Gói ăn hỏi 13">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gói Ăn Hỏi</h5>
+                                    <ul class="features-list">
+                                        <li>Trang phục ăn hỏi</li>
+                                        <li>Chụp ảnh ăn hỏi</li>
+                                        <li>Phục vụ tận nơi</li>
+                                    </ul>
+                                    <div class="price">Liên hệ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-ceremony" role="tabpanel" aria-labelledby="tab-ceremony-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/14.png" class="card-img-top" alt="Dịch vụ lễ 14">
+                                <div class="card-body">
+                                    <h5 class="card-title">Trang Phục Lễ</h5>
+                                    <ul class="features-list">
+                                        <li>Veston Rể/Sui <span style="float:right;font-weight:600;"></span></li>
+                                        <li>Áo dài Dâu/Rể <span style="float:right;font-weight:600;"></span></li>
+                                        <li>Take care + Manocanh <span style="float:right;font-weight:600;"></span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card pricing-card h-100">
+                                <img src="images/BangGia/15.png" class="card-img-top" alt="Dịch vụ lễ 15">
+                                <div class="card-body">
+                                    <h5 class="card-title">Dịch Vụ Lễ Khác</h5>
+                                    <ul class="features-list">
+                                        <li>Trang điểm cô dâu</li>
+                                        <li>Chụp ảnh gia đình</li>
+                                        <li>Phục vụ tận nơi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer-modern mt-5">
+            <div class="container py-4">
+                <div class="row align-items-center gy-4">
+                    <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                        <img src="images/Logo/Logo.jpg" alt="YuNgoBridal Logo" class="footer-logo mb-2">
+                        <div class="footer-brand fw-bold">YuNgoBridal</div>
+                        <div class="footer-desc">Dịch vụ cưới hỏi chuyên nghiệp</div>
+                    </div>
+                    <div class="col-md-5 text-center mb-3 mb-md-0">
+                        <div class="footer-info mb-2">
+                            <span class="footer-label">CN1:</span> 138 Hồ Văn Huê - Phú Nhuận - Hồ Chí Minh<br>
+                            <span class="footer-label">CN2:</span> 11 Hoàng Văn Thụ - Pleiku - Gia Lai<br>
+                            <span class="footer-label">Hotline:</span> <a href="tel:0346767553" class="footer-hotline">034 6767 553</a>
+                        </div>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/YuNgoMakeupArtist" target="_blank" title="Facebook" class="footer-social-link"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                            <a href="https://zalo.me/" target="_blank" title="Zalo" class="footer-social-link"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/zalo.svg" alt="Zalo"></a>
+                            <a href="mailto:info@yungobridal.vn" title="Email" class="footer-social-link"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/maildotru.svg" alt="Email"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center text-md-end">
+                        <div class="footer-copyright text-muted small">© 2026 YuNgoBridal.<br>All rights reserved.</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+</body>
+
+</html>
